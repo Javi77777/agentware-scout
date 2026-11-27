@@ -1,0 +1,28 @@
+{"ts":"2026-11-27T21:25:04.878Z","runId":"2026-11-27_21-25-04Z","step":"run-start","details":{"runId":"2026-11-27_21-25-04Z","maxCandidates":10,"llmConfigured":false}}
+{"ts":"2026-11-27T21:25:07.885Z","runId":"2026-11-27_21-25-04Z","step":"source-check","candidate":"aura","decision":"ok","details":{"url":"https://aura-spirits.pages.dev/","status":200,"hits":[]}}
+{"ts":"2026-11-27T21:25:08.762Z","runId":"2026-11-27_21-25-04Z","step":"source-check","candidate":"parus","decision":"ok","details":{"url":"https://parus.fcfs.workers.dev","status":200,"hits":[]}}
+{"ts":"2026-11-27T21:25:09.682Z","runId":"2026-11-27_21-25-04Z","step":"source-check","candidate":"vaultcrack","decision":"ok","details":{"url":"https://vaultcrackprotocol.pages.dev","status":200,"hits":[]}}
+{"ts":"2026-11-27T21:25:10.755Z","runId":"2026-11-27_21-25-04Z","step":"source-check","candidate":"dotgent","decision":"ok","details":{"url":"https://dotgent.xyz/","status":200,"hits":[]}}
+{"ts":"2026-11-27T21:25:10.757Z","runId":"2026-11-27_21-25-04Z","step":"injection-scan","candidate":"aura","decision":"clean","details":{"hits":[]}}
+{"ts":"2026-11-27T21:25:11.573Z","runId":"2026-11-27_21-25-04Z","step":"verify-contract","candidate":"aura","decision":"ok"}
+{"ts":"2026-11-27T21:25:18.825Z","runId":"2026-11-27_21-25-04Z","step":"verdict","candidate":"aura","decision":"PASS","reason":"score 105","details":{"score":105,"checks":["contract-exists:30","metadata:20","supply-readable:10","supply-within-cap:10","free-mint:20","market-live:10","agentic-gate:5"]}}
+{"ts":"2026-11-27T21:25:18.826Z","runId":"2026-11-27_21-25-04Z","step":"injection-scan","candidate":"parus","decision":"clean","details":{"hits":[]}}
+{"ts":"2026-11-27T21:25:18.904Z","runId":"2026-11-27_21-25-04Z","step":"verify-contract","candidate":"parus","decision":"ok"}
+{"ts":"2026-11-27T21:25:20.957Z","runId":"2026-11-27_21-25-04Z","step":"verdict","candidate":"parus","decision":"PASS","reason":"score 105","details":{"score":105,"checks":["contract-exists:30","metadata:20","supply-readable:10","supply-within-cap:10","free-mint:20","market-live:10","agentic-gate:5"]}}
+{"ts":"2026-11-27T21:25:20.958Z","runId":"2026-11-27_21-25-04Z","step":"injection-scan","candidate":"vaultcrack","decision":"clean","details":{"hits":[]}}
+{"ts":"2026-11-27T21:25:21.028Z","runId":"2026-11-27_21-25-04Z","step":"verify-contract","candidate":"vaultcrack","decision":"ok"}
+{"ts":"2026-11-27T21:25:22.732Z","runId":"2026-11-27_21-25-04Z","step":"verdict","candidate":"vaultcrack","decision":"PASS","reason":"score 105","details":{"score":105,"checks":["contract-exists:30","metadata:20","supply-readable:10","supply-within-cap:10","free-mint:20","market-live:10","agentic-gate:5"]}}
+{"ts":"2026-11-27T21:25:22.732Z","runId":"2026-11-27_21-25-04Z","step":"injection-scan","candidate":"dotgent","decision":"clean","details":{"hits":[]}}
+{"ts":"2026-11-27T21:25:22.804Z","runId":"2026-11-27_21-25-04Z","step":"verify-contract","candidate":"dotgent","decision":"ok"}
+{"ts":"2026-11-27T21:25:24.389Z","runId":"2026-11-27_21-25-04Z","step":"verdict","candidate":"dotgent","decision":"PASS","reason":"score 100","details":{"score":100,"checks":["contract-exists:30","metadata:20","supply-readable:10","supply-within-cap:10","free-mint:20","market-live:10"]}}
+{"ts":"2026-11-27T21:25:24.389Z","runId":"2026-11-27_21-25-04Z","step":"injection-scan","candidate":"smbbnb","decision":"clean","details":{"hits":[]}}
+{"ts":"2026-11-27T21:25:24.487Z","runId":"2026-11-27_21-25-04Z","step":"verify-contract","candidate":"smbbnb","decision":"ok"}
+{"ts":"2026-11-27T21:25:25.024Z","runId":"2026-11-27_21-25-04Z","step":"verdict","candidate":"smbbnb","decision":"PASS","reason":"score 105","details":{"score":105,"checks":["contract-exists:30","metadata:20","supply-readable:10","supply-within-cap:10","free-mint:20","small-supply:10","agentic-gate:5"]}}
+{"ts":"2026-11-27T21:25:25.025Z","runId":"2026-11-27_21-25-04Z","step":"injection-scan","candidate":"dead","decision":"clean","details":{"hits":[]}}
+{"ts":"2026-11-27T21:25:25.092Z","runId":"2026-11-27_21-25-04Z","step":"verify-contract","candidate":"dead","decision":"fail","reason":"no bytecode"}
+{"ts":"2026-11-27T21:25:25.093Z","runId":"2026-11-27_21-25-04Z","step":"verdict","candidate":"dead","decision":"QUARANTINE","reason":"no contract code at address","details":{"score":30,"checks":["free-mint:20","small-supply:10"]}}
+{"ts":"2026-11-27T21:25:25.093Z","runId":"2026-11-27_21-25-04Z","step":"injection-scan","candidate":"trap","decision":"QUARANTINE","details":{"hits":["critical:asks for seed phrase","critical:asks for unlimited approval","critical:asks user to paste a secret","warn:urgency language: mint now"]}}
+{"ts":"2026-11-27T21:25:25.220Z","runId":"2026-11-27_21-25-04Z","step":"verify-contract","candidate":"trap","decision":"ok"}
+{"ts":"2026-11-27T21:25:25.697Z","runId":"2026-11-27_21-25-04Z","step":"verdict","candidate":"trap","decision":"QUARANTINE","reason":"injection pattern in announcement: asks for seed phrase; asks for unlimited approval; asks user to paste a secret","details":{"score":100,"checks":["contract-exists:30","metadata:20","supply-readable:10","supply-within-cap:10","free-mint:20","small-supply:10"]}}
+{"ts":"2026-11-27T21:25:25.698Z","runId":"2026-11-27_21-25-04Z","step":"llm-summary","decision":"skipped","reason":"no LLM key configured — deterministic scoring only"}
+{"ts":"2026-11-27T21:25:25.706Z","runId":"2026-11-27_21-25-04Z","step":"run-done","details":{"passed":5,"quarantined":2,"briefPath":"output/brief.md","tracePath":"/home/hatch/workspace/agentware-scout/output/trace-2026-11-27_21-25-04Z.jsonl"}}
